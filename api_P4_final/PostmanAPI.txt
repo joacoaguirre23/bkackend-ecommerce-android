@@ -1,0 +1,28 @@
+Registrar
+
+POST
+http://localhost:8080/api/register
+
+{
+  "name": "Freddy",
+  "lastname": "Sepulveda",
+  "email": "freddy@mail.com",
+  "phone": "987654321",
+  "password": "123456"
+}
+
+
+Login
+POST
+http://localhost:8080/api/login
+{
+  "email": "freddy@mail.com",
+  "password": "123456"
+}
+
+
+Llamar users
+
+GET
+http://localhost:8080/api/users
+{ "correo": "freddy@mail.com", "password": "1234" }
